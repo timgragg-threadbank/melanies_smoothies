@@ -35,6 +35,6 @@ try:
                 st.write('something went wrong!')
     else:
         st.success('No pending orders')
-except(e):
+except e:
     st.write('error')
     st.write(e)
